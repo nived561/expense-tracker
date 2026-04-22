@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    max-width: 600px;
+    margin: auto;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+input, button, select {
+    margin: 5px;
+    padding: 8px;
+}
+
+button {
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    margin-left: 10px;
+}
